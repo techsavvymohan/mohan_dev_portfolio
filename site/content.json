@@ -1,6 +1,6 @@
 {
  "owner": "alexrivera",
- "fetchedAt": "2026-11-25T09:11:39.315Z",
+ "fetchedAt": "2026-11-27T16:44:54.338Z",
  "about": {
   "repo": "alexrivera",
   "lines": [
@@ -13,7 +13,7 @@
    "[GitHub](https://github.com/alexrivera)",
    "[LinkedIn](https://www.linkedin.com/in/alexrivera)",
    "[X / Twitter](https://x.com/alexrivera)",
-   "[Blog](https://alexrivera.dev/blog)"
+   "[Blog](https://mohan.dev/blog)"
   ]
  },
  "projects": [
@@ -660,7 +660,7 @@
  "links": [
   {
    "label": "Email",
-   "url": "mailto:hello@alexrivera.dev"
+   "url": "mailto:hello@mohan.dev"
   },
   {
    "label": "GitHub",
@@ -676,7 +676,7 @@
   },
   {
    "label": "Blog",
-   "url": "https://alexrivera.dev/blog"
+   "url": "https://mohan.dev/blog"
   }
  ],
  "more": [

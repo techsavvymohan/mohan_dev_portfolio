@@ -3,7 +3,7 @@
     "name": "Alex Rivera",
     "barTitle": "ALEX RIVERA",
     "terminalUser": "alex",
-    "domain": "alexrivera.dev",
+    "domain": "mohan.dev",
     "tagline": "systems, developer tools, open source.",
     "github": "alexrivera",
     "storagePrefix": "portfolio"
@@ -15,7 +15,7 @@
   "links": [
     {
       "label": "Email",
-      "url": "mailto:hello@alexrivera.dev"
+      "url": "mailto:hello@mohan.dev"
     },
     {
       "label": "GitHub",
@@ -31,7 +31,7 @@
     },
     {
       "label": "Blog",
-      "url": "https://alexrivera.dev/blog"
+      "url": "https://mohan.dev/blog"
     }
   ],
   "work": [
