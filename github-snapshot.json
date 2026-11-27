@@ -1,36 +1,36 @@
 {
- "account": "alexrivera",
- "followers": 248,
- "profile": "https://github.com/alexrivera",
+ "account": "techsavvymohan",
+ "followers": 12,
+ "profile": "https://github.com/techsavvymohan",
  "stars": {
-  "total": 312,
-  "own": 312,
+  "total": 48,
+  "own": 48,
   "marketplace": 0,
-  "repositoryCount": 24,
+  "repositoryCount": 23,
   "scope": "Public owned non-fork repositories",
   "repositories": [
    {
-    "name": "alexrivera/pulsedb",
-    "url": "https://github.com/alexrivera/pulsedb",
-    "stars": 164,
+    "name": "techsavvymohan/CryptoSniper",
+    "url": "https://github.com/techsavvymohan/CryptoSniper",
+    "stars": 18,
     "extra": false
    },
    {
-    "name": "alexrivera/termflow",
-    "url": "https://github.com/alexrivera/termflow",
-    "stars": 89,
+    "name": "techsavvymohan/OWH_V3",
+    "url": "https://github.com/techsavvymohan/OWH_V3",
+    "stars": 14,
     "extra": false
    },
    {
-    "name": "alexrivera/tracekit",
-    "url": "https://github.com/alexrivera/tracekit",
-    "stars": 42,
+    "name": "techsavvymohan/MatchingEngine",
+    "url": "https://github.com/techsavvymohan/MatchingEngine",
+    "stars": 9,
     "extra": false
    },
    {
-    "name": "alexrivera/schemasync",
-    "url": "https://github.com/alexrivera/schemasync",
-    "stars": 17,
+    "name": "techsavvymohan/WhisperTranscriptionTool",
+    "url": "https://github.com/techsavvymohan/WhisperTranscriptionTool",
+    "stars": 7,
     "extra": false
    }
   ]

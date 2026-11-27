@@ -1,198 +1,181 @@
 {
   "identity": {
-    "name": "Alex Rivera",
-    "barTitle": "ALEX RIVERA",
-    "terminalUser": "alex",
+    "name": "Mohan Singh Dhakarey",
+    "barTitle": "MOHAN SINGH",
+    "terminalUser": "mohan",
     "domain": "mohan.dev",
-    "tagline": "systems, developer tools, open source.",
-    "github": "alexrivera",
-    "storagePrefix": "portfolio"
+    "tagline": "algorithmic trading, high-performance web & ai systems.",
+    "github": "techsavvymohan",
+    "storagePrefix": "mohan_portfolio"
   },
   "about": {
-    "bio": "Systems and full-stack engineer building developer tools, distributed storage engines, and open-source software.",
-    "extra": "San Francisco · Open Source"
+    "bio": "Full-stack engineer and algorithmic systems developer building institutional trading engines, sub-millisecond execution tools, and high-performance modern web flagships.",
+    "extra": "India · Quantitative Trading & Full-Stack Systems"
   },
   "links": [
     {
       "label": "Email",
-      "url": "mailto:hello@mohan.dev"
+      "url": "mailto:mohansinghdhakrey01@gmail.com"
     },
     {
       "label": "GitHub",
-      "url": "https://github.com/alexrivera"
+      "url": "https://github.com/techsavvymohan"
     },
     {
       "label": "LinkedIn",
-      "url": "https://www.linkedin.com/in/alexrivera"
+      "url": "https://www.linkedin.com/in/techsavvymohan"
     },
     {
-      "label": "X / Twitter",
-      "url": "https://x.com/alexrivera"
-    },
-    {
-      "label": "Blog",
-      "url": "https://mohan.dev/blog"
+      "label": "Portfolio",
+      "url": "https://mohan.dev"
     }
   ],
   "work": [
     {
-      "when": "06/2024 – present",
-      "title": "Senior Systems Engineer",
-      "org": "CloudScale",
-      "where": "San Francisco · Hybrid",
-      "desc": "Leading the distributed query execution engine and low-latency telemetry pipeline in Rust and Go.",
-      "url": "https://example.com/cloudscale"
-    },
-    {
-      "when": "03/2022 – 05/2024",
-      "title": "Software Engineer",
-      "org": "DevFlow",
+      "when": "2024 – present",
+      "title": "Lead Quantitative & Systems Developer",
+      "org": "Proprietary Trading & MEV Fund",
       "where": "Remote",
-      "desc": "Built CLI developer tooling, local sandbox runtimes, and real-time build log streaming for 50k+ engineers.",
-      "url": "https://example.com/devflow"
+      "desc": "Architected atomic cross-DEX MEV arbitrage on Solana using Yellowstone gRPC & Jito Bundles alongside concurrent orderflow scalpers on Hyperliquid L1 & Bybit V5.",
+      "url": "https://github.com/techsavvymohan/CryptoSniper"
     },
     {
-      "when": "01/2021 – present",
-      "title": "Core Maintainer",
-      "org": "OpenTrace",
-      "where": "Open source",
-      "desc": "Maintaining open-source distributed tracing SDKs and terminal visualization tools.",
-      "url": "https://github.com/alexrivera"
-    },
-    {
-      "when": "05/2020 – 08/2020",
-      "title": "Open Source Fellow",
-      "org": "SystemsLab",
+      "when": "2023 – present",
+      "title": "Frontend & Creative Technologist",
+      "org": "OnlyWayOnline",
       "where": "Remote",
-      "desc": "Implemented zero-copy serialization primitives and benchmarked memory-mapped storage formats."
+      "desc": "Engineered digital flagship platforms using React 19, Vite, TypeScript, and GSAP, featuring responsive canvas graphics, neo-brutalist layouts, and custom scroll choreography.",
+      "url": "https://github.com/techsavvymohan/OWH_V3"
+    },
+    {
+      "when": "2022 – 2024",
+      "title": "Software Engineer & AI Solutions",
+      "org": "Algorithmic & AI Solutions",
+      "where": "India",
+      "desc": "Developed limit order book matching engines in Python, integrated Whisper speech-to-text models, and delivered secure backend automation services.",
+      "url": "https://github.com/techsavvymohan"
     }
   ],
   "projects": [
     {
-      "name": "PulseDB",
-      "tag": "Database · Rust",
-      "desc": "An embedded time-series storage engine written in Rust with sub-millisecond range queries and vectorized compression.",
-      "long": "PulseDB is a lightweight embedded time-series database designed for edge telemetry and local developer metrics. It features gorilla-style delta encoding, memory-mapped segment files, and a zero-allocation query iterator.",
-      "githubRepo": "",
+      "name": "CryptoSniper",
+      "tag": "Trading · Solana & MEV",
+      "desc": "Institutional dual-engine crypto trading fund: Atomic cross-DEX MEV on Solana alongside concurrent 3-engine orderflow scalper on Hyperliquid L1 & Bybit V5.",
+      "long": "Built in a sub-millisecond TypeScript monorepo with Yellowstone gRPC, Jito Bundles, 100% dynamic math calculations, and audited 3-tranche risk management.",
+      "githubRepo": "techsavvymohan/CryptoSniper",
       "shots": [
         "shots/project-1.svg"
       ],
       "stack": [
-        "Rust",
-        "SQLite",
-        "WebAssembly",
-        "TypeScript"
+        "TypeScript",
+        "Solana",
+        "gRPC",
+        "Hyperliquid",
+        "Bybit V5"
       ],
-      "url": "https://github.com/alexrivera/pulsedb"
+      "url": "https://github.com/techsavvymohan/CryptoSniper"
     },
     {
-      "name": "TermFlow",
-      "tag": "CLI · Go",
-      "desc": "A fast terminal multiplexer and task runner with live dependency graphs and structured log filtering.",
-      "long": "TermFlow orchestrates local microservices and build pipelines from a single declarative manifest. It streams colorized output, detects port conflicts automatically, and exports execution timelines.",
-      "githubRepo": "",
+      "name": "OWH_V3",
+      "tag": "Web Experience · React 19 & GSAP",
+      "desc": "Official digital flagship for OnlyWayOnline featuring neo-brutalist aesthetics, interactive scope estimator, and smooth scroll choreography.",
+      "long": "High-performance agency flagship built with React 19, TypeScript, Vite, and GSAP. Features dynamic micro-animations, custom cursor interactions, and responsive layouts.",
+      "githubRepo": "techsavvymohan/OWH_V3",
       "shots": [
         "shots/project-2.svg"
       ],
       "stack": [
-        "Go",
-        "Terminal",
-        "Docker",
-        "Linux"
-      ],
-      "url": "https://github.com/alexrivera/termflow"
-    },
-    {
-      "name": "TraceKit",
-      "tag": "Observability · TypeScript",
-      "desc": "Zero-overhead OpenTelemetry trace viewer that runs entirely in the browser from JSONL trace dumps.",
-      "long": "TraceKit lets engineers inspect distributed traces locally without spinning up heavy observability backends. Drop a trace file into the browser and inspect flamegraphs, critical paths, and span attributes.",
-      "githubRepo": "",
-      "shots": [],
-      "stack": [
+        "React 19",
         "TypeScript",
-        "React",
-        "Canvas",
-        "OpenTelemetry"
+        "Vite",
+        "GSAP",
+        "TailwindCSS"
       ],
-      "url": "https://github.com/alexrivera/tracekit"
+      "url": "https://github.com/techsavvymohan/OWH_V3"
     },
     {
-      "name": "SchemaSync",
-      "tag": "Tooling · Python",
-      "desc": "Automated database migration validator that catches breaking schema changes and missing indexes in CI.",
-      "long": "SchemaSync parses SQL and ORM migrations in pull requests, simulates lock contention against production table statistics, and posts actionable safety reports.",
-      "githubRepo": "",
+      "name": "MatchingEngine",
+      "tag": "Fintech · Python",
+      "desc": "High-throughput limit order book matching engine for simulated prop firm trading and multi-asset execution.",
+      "long": "Engineered low-latency matching algorithms supporting limit, market, and stop orders with deterministic price-time priority matching and audit logs.",
+      "githubRepo": "techsavvymohan/MatchingEngine",
       "shots": [],
       "stack": [
         "Python",
-        "PostgreSQL",
-        "GitHub Actions"
+        "Data Structures",
+        "Algorithms",
+        "Fintech"
       ],
-      "url": "https://github.com/alexrivera/schemasync"
+      "url": "https://github.com/techsavvymohan/MatchingEngine"
     },
     {
-      "name": "MiniKV",
-      "tag": "Storage · C",
-      "desc": "A minimal Raft-backed key-value store built to explore consensus algorithms and deterministic simulation testing.",
-      "long": "MiniKV implements leader election, log replication, and snapshot compaction in under 2,000 lines of C with a deterministic network simulator.",
-      "githubRepo": "",
+      "name": "WhisperTranscriptionTool",
+      "tag": "AI · Audio Processing",
+      "desc": "Local speech-to-text transcription engine powered by OpenAI Whisper for rapid batch multimedia processing.",
+      "long": "Automated CLI and audio pipeline for local audio transcription with timestamp synchronization, speaker identification, and subtitle formatting.",
+      "githubRepo": "techsavvymohan/WhisperTranscriptionTool",
+      "shots": [],
+      "stack": [
+        "Python",
+        "OpenAI Whisper",
+        "FFmpeg",
+        "AI"
+      ],
+      "url": "https://github.com/techsavvymohan/WhisperTranscriptionTool"
+    },
+    {
+      "name": "ViralForge",
+      "tag": "Platform · TypeScript",
+      "desc": "Automated workflow engine for content generation, distribution, and creator analytics.",
+      "long": "Batch processing and scheduling platform tailored for digital marketing automation and dynamic content templating.",
+      "githubRepo": "techsavvymohan/viralforge",
       "more": true,
       "shots": [],
       "stack": [
-        "C",
-        "Networking",
-        "Raft"
+        "TypeScript",
+        "Node.js",
+        "APIs"
       ],
-      "url": "https://github.com/alexrivera/minikv"
+      "url": "https://github.com/techsavvymohan/viralforge"
     },
     {
-      "name": "Dotfiles",
-      "tag": "Config · Neovim",
-      "desc": "Modular Neovim, Fish shell, and tmux configuration tuned for fast keyboard-driven development.",
-      "long": "Cross-platform terminal environment with custom Lua plugins, minimal LSP setup, and synchronized color palettes.",
-      "githubRepo": "",
+      "name": "GoCoupon-Magic",
+      "tag": "E-Commerce · Full-Stack",
+      "desc": "Automated coupon validation and deal discovery platform for high-intent e-commerce savings.",
+      "long": "Real-time scraper and validator checking promotional discount codes across merchants and aggregating live deals.",
+      "githubRepo": "techsavvymohan/gocoupon-magic",
       "more": true,
       "shots": [],
       "stack": [
-        "Lua",
-        "Neovim",
-        "Shell"
+        "TypeScript",
+        "Web Scraping",
+        "APIs"
       ],
-      "url": "https://github.com/alexrivera/dotfiles"
+      "url": "https://github.com/techsavvymohan/gocoupon-magic"
     }
   ],
-  "talks": [
-    {
-      "name": "Systems Conf",
-      "place": "San Francisco, USA",
-      "when": "Oct 2025",
-      "lat": 37.77,
-      "lon": -122.41,
-      "desc": "Building deterministic simulation harnesses for storage engines — catching race conditions before production.",
-      "url": "https://example.com/talk-1",
-      "photos": []
-    },
-    {
-      "name": "Open Source Summit",
-      "place": "London, UK",
-      "when": "May 2024",
-      "lat": 51.51,
-      "lon": -0.13,
-      "desc": "Designing zero-dependency developer tools that run fast on every platform.",
-      "url": "https://example.com/talk-2",
-      "photos": []
-    }
+  "talks": [],
+  "wallRepos": [
+    "techsavvymohan/CryptoSniper",
+    "techsavvymohan/OWH_V3",
+    "techsavvymohan/MatchingEngine"
   ],
-  "wallRepos": [],
   "siteStack": [
     {
-      "name": "Vanilla JS",
-      "via": "zero-build frontend"
+      "name": "TypeScript / JS",
+      "via": "frontend & backend systems"
+    },
+    {
+      "name": "Python",
+      "via": "trading engines & ai pipelines"
+    },
+    {
+      "name": "React 19 & GSAP",
+      "via": "interactive agency web experiences"
     },
     {
       "name": "Canvas 2D",
-      "via": "intro + contribution ink"
+      "via": "intro & code wall animations"
     }
   ]
 }

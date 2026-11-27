@@ -9,12 +9,12 @@
    "top": [
     {
      "repo": "pulsedb",
-     "owner": "alexrivera",
+     "owner": "techsavvymohan",
      "commits": 12
     },
     {
      "repo": "tracekit",
-     "owner": "alexrivera",
+     "owner": "techsavvymohan",
      "commits": 4
     }
    ]
@@ -24,12 +24,12 @@
    "top": [
     {
      "repo": "termflow",
-     "owner": "alexrivera",
+     "owner": "techsavvymohan",
      "commits": 19
     },
     {
      "repo": "pulsedb",
-     "owner": "alexrivera",
+     "owner": "techsavvymohan",
      "commits": 9
     }
    ]
@@ -39,12 +39,12 @@
    "top": [
     {
      "repo": "tracekit",
-     "owner": "alexrivera",
+     "owner": "techsavvymohan",
      "commits": 26
     },
     {
      "repo": "minikv",
-     "owner": "alexrivera",
+     "owner": "techsavvymohan",
      "commits": 14
     }
    ]
@@ -54,12 +54,12 @@
    "top": [
     {
      "repo": "schemasync",
-     "owner": "alexrivera",
+     "owner": "techsavvymohan",
      "commits": 33
     },
     {
      "repo": "termflow",
-     "owner": "alexrivera",
+     "owner": "techsavvymohan",
      "commits": 5
     }
    ]
@@ -69,12 +69,12 @@
    "top": [
     {
      "repo": "pulsedb",
-     "owner": "alexrivera",
+     "owner": "techsavvymohan",
      "commits": 17
     },
     {
      "repo": "tracekit",
-     "owner": "alexrivera",
+     "owner": "techsavvymohan",
      "commits": 10
     }
    ]
@@ -84,12 +84,12 @@
    "top": [
     {
      "repo": "termflow",
-     "owner": "alexrivera",
+     "owner": "techsavvymohan",
      "commits": 24
     },
     {
      "repo": "pulsedb",
-     "owner": "alexrivera",
+     "owner": "techsavvymohan",
      "commits": 15
     }
    ]
@@ -99,12 +99,12 @@
    "top": [
     {
      "repo": "tracekit",
-     "owner": "alexrivera",
+     "owner": "techsavvymohan",
      "commits": 31
     },
     {
      "repo": "minikv",
-     "owner": "alexrivera",
+     "owner": "techsavvymohan",
      "commits": 6
     }
    ]
@@ -114,12 +114,12 @@
    "top": [
     {
      "repo": "schemasync",
-     "owner": "alexrivera",
+     "owner": "techsavvymohan",
      "commits": 15
     },
     {
      "repo": "termflow",
-     "owner": "alexrivera",
+     "owner": "techsavvymohan",
      "commits": 11
     }
    ]
@@ -129,12 +129,12 @@
    "top": [
     {
      "repo": "pulsedb",
-     "owner": "alexrivera",
+     "owner": "techsavvymohan",
      "commits": 22
     },
     {
      "repo": "tracekit",
-     "owner": "alexrivera",
+     "owner": "techsavvymohan",
      "commits": 16
     }
    ]
@@ -144,12 +144,12 @@
    "top": [
     {
      "repo": "termflow",
-     "owner": "alexrivera",
+     "owner": "techsavvymohan",
      "commits": 29
     },
     {
      "repo": "pulsedb",
-     "owner": "alexrivera",
+     "owner": "techsavvymohan",
      "commits": 7
     }
    ]
@@ -159,12 +159,12 @@
    "top": [
     {
      "repo": "tracekit",
-     "owner": "alexrivera",
+     "owner": "techsavvymohan",
      "commits": 13
     },
     {
      "repo": "minikv",
-     "owner": "alexrivera",
+     "owner": "techsavvymohan",
      "commits": 12
     }
    ]

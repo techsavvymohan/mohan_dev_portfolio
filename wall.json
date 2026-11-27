@@ -1,12 +1,12 @@
 {
  "files": [
   {
-   "repo": "pulsedb",
+   "repo": "CryptoSniper",
    "path": "src/engine/segment.rs",
    "sha": "0000001",
    "lang": "c",
    "firstLine": 1,
-   "url": "https://github.com/alexrivera/pulsedb",
+   "url": "https://github.com/techsavvymohan/CryptoSniper",
    "lines": [
     "pub struct Segment {",
     "    start_ts: u64,",
@@ -24,12 +24,12 @@
    ]
   },
   {
-   "repo": "termflow",
+   "repo": "OWH_V3",
    "path": "internal/runner/graph.go",
    "sha": "0000002",
    "lang": "c",
    "firstLine": 1,
-   "url": "https://github.com/alexrivera/termflow",
+   "url": "https://github.com/techsavvymohan/OWH_V3",
    "lines": [
     "package runner",
     "",
@@ -54,12 +54,12 @@
    ]
   },
   {
-   "repo": "tracekit",
+   "repo": "MatchingEngine",
    "path": "src/flame/layout.ts",
    "sha": "0000003",
    "lang": "js",
    "firstLine": 1,
-   "url": "https://github.com/alexrivera/tracekit",
+   "url": "https://github.com/techsavvymohan/MatchingEngine",
    "lines": [
     "export interface SpanNode {",
     "  id: string;",
@@ -81,12 +81,12 @@
    ]
   },
   {
-   "repo": "schemasync",
+   "repo": "WhisperTranscriptionTool",
    "path": "schemasync/checker.py",
    "sha": "0000004",
    "lang": "python",
    "firstLine": 1,
-   "url": "https://github.com/alexrivera/schemasync",
+   "url": "https://github.com/techsavvymohan/WhisperTranscriptionTool",
    "lines": [
     "from dataclasses import dataclass",
     "",
